@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#fff3dc"/>
+<text x="60" y="92" font-family="system-ui,sans-serif" font-size="58" font-weight="800" fill="#221407">Threat<tspan fill="#e8480c">Canvas</tspan></text>
+<text x="60" y="132" font-family="system-ui,sans-serif" font-size="24" fill="#4a2f16">A security review that answers with an interface, rendered from OpenUI Lang.</text>
+<g font-family="system-ui,sans-serif">
+<rect x="60" y="175" width="330" height="150" rx="18" fill="#fffdf7" stroke="#221407" stroke-width="3"/>
+<text x="88" y="215" font-size="17" font-weight="700" fill="#7a5c3e">RISK SCORE</text>
+<text x="88" y="272" font-size="46" font-weight="800" fill="#221407">67 / 100</text>
+<text x="88" y="305" font-size="20" fill="#7a5c3e">High risk</text>
+<rect x="420" y="175" width="330" height="150" rx="18" fill="#fffdf7" stroke="#221407" stroke-width="3"/>
+<text x="448" y="215" font-size="17" font-weight="700" fill="#7a5c3e">EXPOSURE</text>
+<text x="448" y="272" font-size="46" font-weight="800" fill="#221407">Public</text>
+<text x="448" y="305" font-size="20" fill="#7a5c3e">auth: API keys</text>
+<rect x="780" y="175" width="360" height="150" rx="18" fill="#fffdf7" stroke="#221407" stroke-width="3"/>
+<text x="808" y="215" font-size="17" font-weight="700" fill="#7a5c3e">FIX FIRST</text>
+<text x="808" y="272" font-size="46" font-weight="800" fill="#221407">4 actions</text>
+<text x="808" y="305" font-size="20" fill="#7a5c3e">ordered by impact</text>
+<rect x="60" y="355" width="1080" height="110" rx="18" fill="#ffffff" stroke="#221407" stroke-width="3"/>
+<text x="88" y="395" font-size="22" font-weight="800" fill="#221407">Risk meter - High</text>
+<rect x="88" y="412" width="1024" height="24" rx="12" fill="#ffe9c7" stroke="#221407" stroke-width="2"/>
+<rect x="88" y="412" width="686" height="24" rx="12" fill="#e8480c"/>
+<rect x="60" y="490" width="1080" height="130" rx="18" fill="#221407"/>
+<text x="88" y="535" font-family="monospace" font-size="21" fill="#ffe9c7">root = Stack([head, stats, meter, fixes, coverage, note])</text>
+<text x="88" y="575" font-family="monospace" font-size="21" fill="#ffb03a">meter = RiskMeter(67, "High")</text>
+</g>
+</svg>
