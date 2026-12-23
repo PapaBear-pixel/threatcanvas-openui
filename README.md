@@ -1,8 +1,10 @@
 # ThreatCanvas 🔥
 
-Security reviews that answer with an interface, not chat text. Built for Burn The Chat with OpenUI.
+Security reviews are usually a wall of chat text that is hard to scan, share, or act on. ThreatCanvas turns a plain-English description of your system into a live security-review interface — risk meter, checklist, tables and callouts — so a builder or reviewer can see the risks and next steps at a glance instead of reading paragraphs.
 
-Live: https://papabear-pixel.github.io/threatcanvas-openui/
+Built for Burn The Chat with OpenUI.
+
+**Live demo:** https://papabear-pixel.github.io/threatcanvas-openui/
 
 ## Real OpenUI flow
 
