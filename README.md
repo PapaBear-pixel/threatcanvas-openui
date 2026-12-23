@@ -6,6 +6,8 @@ Built for Burn The Chat with OpenUI.
 
 **Live demo:** https://papabear-pixel.github.io/threatcanvas-openui/
 
+![ThreatCanvas — security review rendered as a live interface with risk score and fix-first checklist](docs/screenshot.png)
+
 ## Real OpenUI flow
 
 1. `src/library.jsx` defines components with `defineComponent` and a library with `createLibrary` from `@openuidev/react-lang`.
